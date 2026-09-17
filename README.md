@@ -13,8 +13,8 @@ years of breaking down complex problems for a living - different domain, same
 habit of asking "how does this actually work?"
 
 * eJPT (INE) - certified
-* CompTIA Network+ (N10-009) - in progress
-* CompTIA Security+ - next on the list
+* CompTIA Network+ (N10-009) - certified
+* CompTIA Security+ - in progress
 * Active on TryHackMe, HTB and INE labs, building a personal homelab
 * Based in Torino, Italy
 
