@@ -14,7 +14,7 @@ habit of asking "how does this actually work?"
 
 * eJPT (INE) - certified
 * CompTIA Network+ (N10-009) - certified
-* CompTIA Security+ - in progress
+* CompTIA Security+ - certified
 * Active on TryHackMe, HTB and INE labs, building a personal homelab
 * Based in Torino, Italy
 
